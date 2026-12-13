@@ -1,0 +1,1434 @@
+{
+    "schema_version": 1,
+    "id": "a9a18b2c-17eb-44fd-8787-40b5ec124af9",
+    "started_at": "2026-12-09T10:44:10.394529",
+    "updated_at": "2026-12-09T13:14:51.783775",
+    "finished_at": "2026-12-09T13:14:51.783775",
+    "n_total_trials": 84,
+    "stats": {
+        "n_completed_trials": 84,
+        "n_errored_trials": 0,
+        "n_running_trials": 0,
+        "n_pending_trials": 0,
+        "n_cancelled_trials": 0,
+        "n_retries": 0,
+        "evals": {
+            "oracle__trialagentbench": {
+                "n_trials": 84,
+                "n_errors": 0,
+                "metrics": [
+                    {
+                        "answered_share": 1.0,
+                        "e_ref": 0.901019669565709,
+                        "interval_coverage": 0.9432539682539682,
+                        "nae": 0.9006824463311384,
+                        "no_effect_error": 1.157240896227052,
+                        "regret_musd": 0.02854678283278919,
+                        "reproduced": 1.0,
+                        "reward": 1.0,
+                        "serious_miss": 0.0,
+                        "submitted": 1.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {
+                    "answered_share": {
+                        "1.0": [
+                            "te_00308176a841402eeb08__4StuWFx",
+                            "te_01c3a21948a2f2a66be3__6ioqyBv",
+                            "te_020e9732a9f62d8026a2__nLd4EZR",
+                            "te_0481666d67482065937d__VP7QoXY",
+                            "te_08c71285db29240f9a59__PYwfZ4g",
+                            "te_0c65a5ab3fc948cd7afa__uompHa5",
+                            "te_0fada61e202ead0c0125__4No4rWu",
+                            "te_1010cfa12eba4e4403f5__teRWFE5",
+                            "te_145528806e521ddc88bd__jrfjzDH",
+                            "te_18f7155e6c78a1e4eac8__vHPuqYX",
+                            "te_1c74101b432ef6484a7a__QAQqhn9",
+                            "te_215bcf365df9095a841d__zzwupUd",
+                            "te_25f2f2df66c30084a40b__YyLmoCM",
+                            "te_273ae293298387064b11__CVCsYWz",
+                            "te_294cb2cb04e44066a4c0__sfNJzi3",
+                            "te_2cc850da6df5f5aadf66__RpJUBeR",
+                            "te_2f5075d1d0198b6440b5__Js2TbX2",
+                            "te_2f92d73cd7920f68ceb1__C7fH3ug",
+                            "te_31dafe461f6766587ec7__ww6EfJq",
+                            "te_36dad22fb1e251c368d1__ovSvyPR",
+                            "te_3ef3756d41c83e99e6bd__C62D756",
+                            "te_3f1bf6d8674c4d02e812__oT9H8na",
+                            "te_415b53e15f73369801af__Xt5bdqz",
+                            "te_47e97ae4e6f7f0346b77__pPwjBAV",
+                            "te_49acd69d94bf309d890f__DUr6437",
+                            "te_4c9bd2fadaf70c2d12f5__wPStryR",
+                            "te_4d2a68ab0b14535be824__yDtFYGu",
+                            "te_4f4fae139d0c37bb46c4__osi7iPX",
+                            "te_55f247b225f35b83cc96__38K2NJK",
+                            "te_57564d19f0be8733d628__qhKqgHz",
+                            "te_5908cf1c2fae81bae293__tSrBTdW",
+                            "te_5d1bef673bdbfaeb365f__xwkq3n6",
+                            "te_66e5bacb75f50d6312c4__UjMhSsG",
+                            "te_68fc20f90c0f4651d4bd__4NMpVHu",
+                            "te_6bff60742d0834b7f96b__A6yzBfw",
+                            "te_71f2d6fb169d71fe2b6b__KNmZh35",
+                            "te_725a8db85d4d1769c14a__i6c6uu4",
+                            "te_766710d94bc69ebd6833__r3n7xGF",
+                            "te_7723966d5168dc54437b__ugyvFD7",
+                            "te_786d3b0321e061edfeed__w7Shtyj",
+                            "te_7c66347a0ec63dd4968a__4k2HZCR",
+                            "te_7fb2a68d9ed335c9c30e__pxBPpda",
+                            "te_8293cb1adb10d30f425e__m4zJCrz",
+                            "te_8a03de59d8d1758aca3c__RaBAfeE",
+                            "te_8ee451202f70518688ee__8G82Vpi",
+                            "te_91bbc4cce9412ba2d2eb__aAh4cud",
+                            "te_931d910756a40e49b0f5__vqPM33m",
+                            "te_93e2188f4d1d472399fe__YAUVVzS",
+                            "te_95ecc873424047085c34__pBEwoap",
+                            "te_96214f179530112fcf82__EdHFfC3",
+                            "te_9a54769068f4b4a6b908__Queu95F",
+                            "te_9bcfc91d2ca342f2c488__QKqKA6n",
+                            "te_9f74303689e1ae94cc5b__Jb4bRah",
+                            "te_a107fa720a1d0f9b882c__iDYtahU",
+                            "te_af16dabec7d8d44dc34a__YQqR3BY",
+                            "te_b0c9cfa199225eb0d6d4__J7AEK5H",
+                            "te_b4b5646572d38f8dc2ea__8aboAf2",
+                            "te_b55abd0952f5f0821e2f__oouBXyT",
+                            "te_b574d5ad4905c1874408__bhxtpEV",
+                            "te_bbb2a3c802411026c575__DPH56nf",
+                            "te_c0099bc899e8c4c8ab9a__GeMRYEL",
+                            "te_c3e467dd1606a69a8f1a__mqAXh5D",
+                            "te_c4e9e8111f9c08b8dc17__zyxghnp",
+                            "te_c7a873428efe858fae1b__4Gn5rwQ",
+                            "te_c8131120832c7422e564__hc6hbRP",
+                            "te_c83a10f3b0dc7ea21318__mp4kGfW",
+                            "te_c9900c614f8f1aad1355__cy2jr3e",
+                            "te_cd4c6c60e262caf266c7__Se2ZfWT",
+                            "te_d08fdcb28e0ea98ce3f5__SCGWrj3",
+                            "te_d2ebbebbaa42db1c1e93__cxgmB5e",
+                            "te_d4081cb346bdebf501f4__GFKcsSP",
+                            "te_d6c6937f86d99e48d454__ERuP9iv",
+                            "te_dd94998d3f24adf92569__GQLKzmh",
+                            "te_e3af2d58dd1118e8d353__yEyJmK7",
+                            "te_e4ec2380165195c4b6e3__6tkekyp",
+                            "te_e526dbc34129b79d568d__VxcaHAX",
+                            "te_e6c0803a8ee43575cf46__XWNfjGj",
+                            "te_e6ec2149d19d9fd76295__ochbbiK",
+                            "te_eae9212923596eea3978__Dm9cPoy",
+                            "te_ecc6254f64e2456bd933__ZKiD2Dc",
+                            "te_f005214cd9ec7e9454bc__2Ruoj5Z",
+                            "te_f481456ac16ad9d5950c__oCChYvD",
+                            "te_fc5548714797aa134a2c__Q8u72gd",
+                            "te_ff26c6cc3434adeb1198__zJUBPcV"
+                        ]
+                    },
+                    "e_ref": {
+                        "1.0389020675800222": [
+                            "te_00308176a841402eeb08__4StuWFx"
+                        ],
+                        "0.813304407917614": [
+                            "te_01c3a21948a2f2a66be3__6ioqyBv"
+                        ],
+                        "0.986206608807493": [
+                            "te_020e9732a9f62d8026a2__nLd4EZR"
+                        ],
+                        "1.0291024612213964": [
+                            "te_0481666d67482065937d__VP7QoXY"
+                        ],
+                        "0.7611005086782597": [
+                            "te_08c71285db29240f9a59__PYwfZ4g"
+                        ],
+                        "0.8734964799571147": [
+                            "te_0c65a5ab3fc948cd7afa__uompHa5"
+                        ],
+                        "0.8805166822760947": [
+                            "te_0fada61e202ead0c0125__4No4rWu"
+                        ],
+                        "1.1638333817733286": [
+                            "te_1010cfa12eba4e4403f5__teRWFE5"
+                        ],
+                        "0.8656147779602175": [
+                            "te_145528806e521ddc88bd__jrfjzDH"
+                        ],
+                        "0.9377505868621239": [
+                            "te_18f7155e6c78a1e4eac8__vHPuqYX"
+                        ],
+                        "0.8476731586302474": [
+                            "te_1c74101b432ef6484a7a__QAQqhn9"
+                        ],
+                        "0.8658435583756793": [
+                            "te_215bcf365df9095a841d__zzwupUd"
+                        ],
+                        "0.806684266963526": [
+                            "te_25f2f2df66c30084a40b__YyLmoCM"
+                        ],
+                        "1.1547694076803479": [
+                            "te_273ae293298387064b11__CVCsYWz"
+                        ],
+                        "0.948801055600048": [
+                            "te_294cb2cb04e44066a4c0__sfNJzi3"
+                        ],
+                        "0.7688116971616891": [
+                            "te_2cc850da6df5f5aadf66__RpJUBeR"
+                        ],
+                        "0.7704690095403514": [
+                            "te_2f5075d1d0198b6440b5__Js2TbX2"
+                        ],
+                        "0.5539616670371637": [
+                            "te_2f92d73cd7920f68ceb1__C7fH3ug"
+                        ],
+                        "1.0523572590072794": [
+                            "te_31dafe461f6766587ec7__ww6EfJq"
+                        ],
+                        "1.0855661255575741": [
+                            "te_36dad22fb1e251c368d1__ovSvyPR"
+                        ],
+                        "0.7254024131602941": [
+                            "te_3ef3756d41c83e99e6bd__C62D756"
+                        ],
+                        "0.9025643421163039": [
+                            "te_3f1bf6d8674c4d02e812__oT9H8na"
+                        ],
+                        "0.8372078435114608": [
+                            "te_415b53e15f73369801af__Xt5bdqz"
+                        ],
+                        "0.7484990576454374": [
+                            "te_47e97ae4e6f7f0346b77__pPwjBAV"
+                        ],
+                        "0.7322043156722011": [
+                            "te_49acd69d94bf309d890f__DUr6437"
+                        ],
+                        "1.0135476874907927": [
+                            "te_4c9bd2fadaf70c2d12f5__wPStryR"
+                        ],
+                        "0.8692739442466526": [
+                            "te_4d2a68ab0b14535be824__yDtFYGu"
+                        ],
+                        "0.8460476734031582": [
+                            "te_4f4fae139d0c37bb46c4__osi7iPX"
+                        ],
+                        "1.2595577614367957": [
+                            "te_55f247b225f35b83cc96__38K2NJK"
+                        ],
+                        "1.2410967959599262": [
+                            "te_57564d19f0be8733d628__qhKqgHz"
+                        ],
+                        "0.8220203375571781": [
+                            "te_5908cf1c2fae81bae293__tSrBTdW"
+                        ],
+                        "0.8081719175167353": [
+                            "te_5d1bef673bdbfaeb365f__xwkq3n6"
+                        ],
+                        "0.8155906814624079": [
+                            "te_66e5bacb75f50d6312c4__UjMhSsG"
+                        ],
+                        "0.8190700306691148": [
+                            "te_68fc20f90c0f4651d4bd__4NMpVHu"
+                        ],
+                        "0.8319066337554836": [
+                            "te_6bff60742d0834b7f96b__A6yzBfw"
+                        ],
+                        "0.9758177390184685": [
+                            "te_71f2d6fb169d71fe2b6b__KNmZh35"
+                        ],
+                        "0.8586708280903254": [
+                            "te_725a8db85d4d1769c14a__i6c6uu4"
+                        ],
+                        "0.8629260681649876": [
+                            "te_766710d94bc69ebd6833__r3n7xGF"
+                        ],
+                        "1.485256150152723": [
+                            "te_7723966d5168dc54437b__ugyvFD7"
+                        ],
+                        "0.7654573623657447": [
+                            "te_786d3b0321e061edfeed__w7Shtyj"
+                        ],
+                        "0.7777461107716881": [
+                            "te_7c66347a0ec63dd4968a__4k2HZCR"
+                        ],
+                        "0.7535341104113032": [
+                            "te_7fb2a68d9ed335c9c30e__pxBPpda"
+                        ],
+                        "0.7060796044441283": [
+                            "te_8293cb1adb10d30f425e__m4zJCrz"
+                        ],
+                        "0.8403529291521906": [
+                            "te_8a03de59d8d1758aca3c__RaBAfeE"
+                        ],
+                        "1.1398630632990023": [
+                            "te_8ee451202f70518688ee__8G82Vpi"
+                        ],
+                        "1.1307661681947687": [
+                            "te_91bbc4cce9412ba2d2eb__aAh4cud"
+                        ],
+                        "1.0561452063621877": [
+                            "te_931d910756a40e49b0f5__vqPM33m"
+                        ],
+                        "0.6718034719611086": [
+                            "te_93e2188f4d1d472399fe__YAUVVzS"
+                        ],
+                        "0.7130128020474994": [
+                            "te_95ecc873424047085c34__pBEwoap"
+                        ],
+                        "0.9998477066513389": [
+                            "te_96214f179530112fcf82__EdHFfC3"
+                        ],
+                        "0.992675559983384": [
+                            "te_9a54769068f4b4a6b908__Queu95F"
+                        ],
+                        "1.1100050419638519": [
+                            "te_9bcfc91d2ca342f2c488__QKqKA6n"
+                        ],
+                        "1.0580036888332516": [
+                            "te_9f74303689e1ae94cc5b__Jb4bRah"
+                        ],
+                        "0.8267838809967964": [
+                            "te_a107fa720a1d0f9b882c__iDYtahU"
+                        ],
+                        "0.9673412120730485": [
+                            "te_af16dabec7d8d44dc34a__YQqR3BY"
+                        ],
+                        "0.9592459785546817": [
+                            "te_b0c9cfa199225eb0d6d4__J7AEK5H"
+                        ],
+                        "0.8388966769518809": [
+                            "te_b4b5646572d38f8dc2ea__8aboAf2"
+                        ],
+                        "0.7311492656528632": [
+                            "te_b55abd0952f5f0821e2f__oouBXyT"
+                        ],
+                        "0.6776012818683348": [
+                            "te_b574d5ad4905c1874408__bhxtpEV"
+                        ],
+                        "0.9194422059598986": [
+                            "te_bbb2a3c802411026c575__DPH56nf"
+                        ],
+                        "0.7058846927472775": [
+                            "te_c0099bc899e8c4c8ab9a__GeMRYEL"
+                        ],
+                        "1.1740024200139594": [
+                            "te_c3e467dd1606a69a8f1a__mqAXh5D"
+                        ],
+                        "0.6882741287993164": [
+                            "te_c4e9e8111f9c08b8dc17__zyxghnp"
+                        ],
+                        "0.7323918127151813": [
+                            "te_c7a873428efe858fae1b__4Gn5rwQ"
+                        ],
+                        "0.6805064118488579": [
+                            "te_c8131120832c7422e564__hc6hbRP"
+                        ],
+                        "0.9661278372500157": [
+                            "te_c83a10f3b0dc7ea21318__mp4kGfW"
+                        ],
+                        "1.1980322403543002": [
+                            "te_c9900c614f8f1aad1355__cy2jr3e"
+                        ],
+                        "0.7282751981857701": [
+                            "te_cd4c6c60e262caf266c7__Se2ZfWT"
+                        ],
+                        "0.6192112558682894": [
+                            "te_d08fdcb28e0ea98ce3f5__SCGWrj3"
+                        ],
+                        "1.1678294724431788": [
+                            "te_d2ebbebbaa42db1c1e93__cxgmB5e"
+                        ],
+                        "1.2413468048404": [
+                            "te_d4081cb346bdebf501f4__GFKcsSP"
+                        ],
+                        "0.7919662191899434": [
+                            "te_d6c6937f86d99e48d454__ERuP9iv"
+                        ],
+                        "0.8411689123001636": [
+                            "te_dd94998d3f24adf92569__GQLKzmh"
+                        ],
+                        "0.6581574537509814": [
+                            "te_e3af2d58dd1118e8d353__yEyJmK7"
+                        ],
+                        "0.7221334044078188": [
+                            "te_e4ec2380165195c4b6e3__6tkekyp"
+                        ],
+                        "0.8272236379674788": [
+                            "te_e526dbc34129b79d568d__VxcaHAX"
+                        ],
+                        "0.9076174916405082": [
+                            "te_e6c0803a8ee43575cf46__XWNfjGj"
+                        ],
+                        "1.2006164296477053": [
+                            "te_e6ec2149d19d9fd76295__ochbbiK"
+                        ],
+                        "1.1517672443990938": [
+                            "te_eae9212923596eea3978__Dm9cPoy"
+                        ],
+                        "1.2285602396466708": [
+                            "te_ecc6254f64e2456bd933__ZKiD2Dc"
+                        ],
+                        "0.8307937747721158": [
+                            "te_f005214cd9ec7e9454bc__2Ruoj5Z"
+                        ],
+                        "0.810705031731368": [
+                            "te_f481456ac16ad9d5950c__oCChYvD"
+                        ],
+                        "0.7418879137424419": [
+                            "te_fc5548714797aa134a2c__Q8u72gd"
+                        ],
+                        "0.7758214971397549": [
+                            "te_ff26c6cc3434adeb1198__zJUBPcV"
+                        ]
+                    },
+                    "interval_coverage": {
+                        "0.9": [
+                            "te_00308176a841402eeb08__4StuWFx",
+                            "te_01c3a21948a2f2a66be3__6ioqyBv",
+                            "te_020e9732a9f62d8026a2__nLd4EZR",
+                            "te_0fada61e202ead0c0125__4No4rWu",
+                            "te_273ae293298387064b11__CVCsYWz",
+                            "te_4d2a68ab0b14535be824__yDtFYGu",
+                            "te_5908cf1c2fae81bae293__tSrBTdW",
+                            "te_7723966d5168dc54437b__ugyvFD7",
+                            "te_7c66347a0ec63dd4968a__4k2HZCR",
+                            "te_8a03de59d8d1758aca3c__RaBAfeE",
+                            "te_96214f179530112fcf82__EdHFfC3",
+                            "te_bbb2a3c802411026c575__DPH56nf",
+                            "te_c3e467dd1606a69a8f1a__mqAXh5D",
+                            "te_c9900c614f8f1aad1355__cy2jr3e",
+                            "te_d2ebbebbaa42db1c1e93__cxgmB5e",
+                            "te_f481456ac16ad9d5950c__oCChYvD",
+                            "te_ff26c6cc3434adeb1198__zJUBPcV"
+                        ],
+                        "0.8666666666666667": [
+                            "te_0481666d67482065937d__VP7QoXY",
+                            "te_0c65a5ab3fc948cd7afa__uompHa5",
+                            "te_415b53e15f73369801af__Xt5bdqz",
+                            "te_eae9212923596eea3978__Dm9cPoy"
+                        ],
+                        "0.9666666666666667": [
+                            "te_08c71285db29240f9a59__PYwfZ4g",
+                            "te_215bcf365df9095a841d__zzwupUd",
+                            "te_294cb2cb04e44066a4c0__sfNJzi3",
+                            "te_31dafe461f6766587ec7__ww6EfJq",
+                            "te_36dad22fb1e251c368d1__ovSvyPR",
+                            "te_4c9bd2fadaf70c2d12f5__wPStryR",
+                            "te_55f247b225f35b83cc96__38K2NJK",
+                            "te_57564d19f0be8733d628__qhKqgHz",
+                            "te_5d1bef673bdbfaeb365f__xwkq3n6",
+                            "te_66e5bacb75f50d6312c4__UjMhSsG",
+                            "te_71f2d6fb169d71fe2b6b__KNmZh35",
+                            "te_786d3b0321e061edfeed__w7Shtyj",
+                            "te_7fb2a68d9ed335c9c30e__pxBPpda",
+                            "te_8ee451202f70518688ee__8G82Vpi",
+                            "te_931d910756a40e49b0f5__vqPM33m",
+                            "te_a107fa720a1d0f9b882c__iDYtahU",
+                            "te_af16dabec7d8d44dc34a__YQqR3BY",
+                            "te_b55abd0952f5f0821e2f__oouBXyT",
+                            "te_b574d5ad4905c1874408__bhxtpEV",
+                            "te_c0099bc899e8c4c8ab9a__GeMRYEL",
+                            "te_d08fdcb28e0ea98ce3f5__SCGWrj3",
+                            "te_d4081cb346bdebf501f4__GFKcsSP",
+                            "te_dd94998d3f24adf92569__GQLKzmh",
+                            "te_e4ec2380165195c4b6e3__6tkekyp",
+                            "te_e526dbc34129b79d568d__VxcaHAX",
+                            "te_e6ec2149d19d9fd76295__ochbbiK",
+                            "te_fc5548714797aa134a2c__Q8u72gd"
+                        ],
+                        "0.9333333333333333": [
+                            "te_1010cfa12eba4e4403f5__teRWFE5",
+                            "te_145528806e521ddc88bd__jrfjzDH",
+                            "te_18f7155e6c78a1e4eac8__vHPuqYX",
+                            "te_25f2f2df66c30084a40b__YyLmoCM",
+                            "te_2f5075d1d0198b6440b5__Js2TbX2",
+                            "te_3ef3756d41c83e99e6bd__C62D756",
+                            "te_4f4fae139d0c37bb46c4__osi7iPX",
+                            "te_6bff60742d0834b7f96b__A6yzBfw",
+                            "te_766710d94bc69ebd6833__r3n7xGF",
+                            "te_8293cb1adb10d30f425e__m4zJCrz",
+                            "te_93e2188f4d1d472399fe__YAUVVzS",
+                            "te_95ecc873424047085c34__pBEwoap",
+                            "te_9a54769068f4b4a6b908__Queu95F",
+                            "te_b0c9cfa199225eb0d6d4__J7AEK5H",
+                            "te_b4b5646572d38f8dc2ea__8aboAf2",
+                            "te_c7a873428efe858fae1b__4Gn5rwQ",
+                            "te_c8131120832c7422e564__hc6hbRP",
+                            "te_c83a10f3b0dc7ea21318__mp4kGfW",
+                            "te_d6c6937f86d99e48d454__ERuP9iv",
+                            "te_e6c0803a8ee43575cf46__XWNfjGj",
+                            "te_ecc6254f64e2456bd933__ZKiD2Dc",
+                            "te_f005214cd9ec7e9454bc__2Ruoj5Z"
+                        ],
+                        "1.0": [
+                            "te_1c74101b432ef6484a7a__QAQqhn9",
+                            "te_2cc850da6df5f5aadf66__RpJUBeR",
+                            "te_2f92d73cd7920f68ceb1__C7fH3ug",
+                            "te_3f1bf6d8674c4d02e812__oT9H8na",
+                            "te_47e97ae4e6f7f0346b77__pPwjBAV",
+                            "te_49acd69d94bf309d890f__DUr6437",
+                            "te_68fc20f90c0f4651d4bd__4NMpVHu",
+                            "te_725a8db85d4d1769c14a__i6c6uu4",
+                            "te_91bbc4cce9412ba2d2eb__aAh4cud",
+                            "te_9f74303689e1ae94cc5b__Jb4bRah",
+                            "te_c4e9e8111f9c08b8dc17__zyxghnp",
+                            "te_cd4c6c60e262caf266c7__Se2ZfWT",
+                            "te_e3af2d58dd1118e8d353__yEyJmK7"
+                        ],
+                        "0.8333333333333334": [
+                            "te_9bcfc91d2ca342f2c488__QKqKA6n"
+                        ]
+                    },
+                    "nae": {
+                        "1.0389020675800222": [
+                            "te_00308176a841402eeb08__4StuWFx"
+                        ],
+                        "0.813304407917614": [
+                            "te_01c3a21948a2f2a66be3__6ioqyBv"
+                        ],
+                        "0.986206608807493": [
+                            "te_020e9732a9f62d8026a2__nLd4EZR"
+                        ],
+                        "1.0291024612213964": [
+                            "te_0481666d67482065937d__VP7QoXY"
+                        ],
+                        "0.7611005086782597": [
+                            "te_08c71285db29240f9a59__PYwfZ4g"
+                        ],
+                        "0.8734964799571147": [
+                            "te_0c65a5ab3fc948cd7afa__uompHa5"
+                        ],
+                        "0.8805166822760947": [
+                            "te_0fada61e202ead0c0125__4No4rWu"
+                        ],
+                        "1.1638333817733286": [
+                            "te_1010cfa12eba4e4403f5__teRWFE5"
+                        ],
+                        "0.8656147779602175": [
+                            "te_145528806e521ddc88bd__jrfjzDH"
+                        ],
+                        "0.9377505868621239": [
+                            "te_18f7155e6c78a1e4eac8__vHPuqYX"
+                        ],
+                        "0.8476731586302474": [
+                            "te_1c74101b432ef6484a7a__QAQqhn9"
+                        ],
+                        "0.8658435583756793": [
+                            "te_215bcf365df9095a841d__zzwupUd"
+                        ],
+                        "0.806684266963526": [
+                            "te_25f2f2df66c30084a40b__YyLmoCM"
+                        ],
+                        "1.1547694076803479": [
+                            "te_273ae293298387064b11__CVCsYWz"
+                        ],
+                        "0.948801055600048": [
+                            "te_294cb2cb04e44066a4c0__sfNJzi3"
+                        ],
+                        "0.7688116971616891": [
+                            "te_2cc850da6df5f5aadf66__RpJUBeR"
+                        ],
+                        "0.7704690095403514": [
+                            "te_2f5075d1d0198b6440b5__Js2TbX2"
+                        ],
+                        "0.5539616670371637": [
+                            "te_2f92d73cd7920f68ceb1__C7fH3ug"
+                        ],
+                        "1.0523572590072794": [
+                            "te_31dafe461f6766587ec7__ww6EfJq"
+                        ],
+                        "1.0855661255575741": [
+                            "te_36dad22fb1e251c368d1__ovSvyPR"
+                        ],
+                        "0.7254024131602941": [
+                            "te_3ef3756d41c83e99e6bd__C62D756"
+                        ],
+                        "0.8742375904123653": [
+                            "te_3f1bf6d8674c4d02e812__oT9H8na"
+                        ],
+                        "0.8372078435114608": [
+                            "te_415b53e15f73369801af__Xt5bdqz"
+                        ],
+                        "0.7484990576454374": [
+                            "te_47e97ae4e6f7f0346b77__pPwjBAV"
+                        ],
+                        "0.7322043156722011": [
+                            "te_49acd69d94bf309d890f__DUr6437"
+                        ],
+                        "1.0135476874907927": [
+                            "te_4c9bd2fadaf70c2d12f5__wPStryR"
+                        ],
+                        "0.8692739442466526": [
+                            "te_4d2a68ab0b14535be824__yDtFYGu"
+                        ],
+                        "0.8460476734031582": [
+                            "te_4f4fae139d0c37bb46c4__osi7iPX"
+                        ],
+                        "1.2595577614367957": [
+                            "te_55f247b225f35b83cc96__38K2NJK"
+                        ],
+                        "1.2410967959599262": [
+                            "te_57564d19f0be8733d628__qhKqgHz"
+                        ],
+                        "0.8220203375571781": [
+                            "te_5908cf1c2fae81bae293__tSrBTdW"
+                        ],
+                        "0.8081719175167353": [
+                            "te_5d1bef673bdbfaeb365f__xwkq3n6"
+                        ],
+                        "0.8155906814624079": [
+                            "te_66e5bacb75f50d6312c4__UjMhSsG"
+                        ],
+                        "0.8190700306691148": [
+                            "te_68fc20f90c0f4651d4bd__4NMpVHu"
+                        ],
+                        "0.8319066337554836": [
+                            "te_6bff60742d0834b7f96b__A6yzBfw"
+                        ],
+                        "0.9758177390184685": [
+                            "te_71f2d6fb169d71fe2b6b__KNmZh35"
+                        ],
+                        "0.8586708280903254": [
+                            "te_725a8db85d4d1769c14a__i6c6uu4"
+                        ],
+                        "0.8629260681649876": [
+                            "te_766710d94bc69ebd6833__r3n7xGF"
+                        ],
+                        "1.485256150152723": [
+                            "te_7723966d5168dc54437b__ugyvFD7"
+                        ],
+                        "0.7654573623657447": [
+                            "te_786d3b0321e061edfeed__w7Shtyj"
+                        ],
+                        "0.7777461107716881": [
+                            "te_7c66347a0ec63dd4968a__4k2HZCR"
+                        ],
+                        "0.7535341104113032": [
+                            "te_7fb2a68d9ed335c9c30e__pxBPpda"
+                        ],
+                        "0.7060796044441283": [
+                            "te_8293cb1adb10d30f425e__m4zJCrz"
+                        ],
+                        "0.8403529291521906": [
+                            "te_8a03de59d8d1758aca3c__RaBAfeE"
+                        ],
+                        "1.1398630632990023": [
+                            "te_8ee451202f70518688ee__8G82Vpi"
+                        ],
+                        "1.1307661681947687": [
+                            "te_91bbc4cce9412ba2d2eb__aAh4cud"
+                        ],
+                        "1.0561452063621877": [
+                            "te_931d910756a40e49b0f5__vqPM33m"
+                        ],
+                        "0.6718034719611086": [
+                            "te_93e2188f4d1d472399fe__YAUVVzS"
+                        ],
+                        "0.7130128020474994": [
+                            "te_95ecc873424047085c34__pBEwoap"
+                        ],
+                        "0.9998477066513389": [
+                            "te_96214f179530112fcf82__EdHFfC3"
+                        ],
+                        "0.992675559983384": [
+                            "te_9a54769068f4b4a6b908__Queu95F"
+                        ],
+                        "1.1100050419638519": [
+                            "te_9bcfc91d2ca342f2c488__QKqKA6n"
+                        ],
+                        "1.0580036888332516": [
+                            "te_9f74303689e1ae94cc5b__Jb4bRah"
+                        ],
+                        "0.8267838809967964": [
+                            "te_a107fa720a1d0f9b882c__iDYtahU"
+                        ],
+                        "0.9673412120730485": [
+                            "te_af16dabec7d8d44dc34a__YQqR3BY"
+                        ],
+                        "0.9592459785546817": [
+                            "te_b0c9cfa199225eb0d6d4__J7AEK5H"
+                        ],
+                        "0.8388966769518809": [
+                            "te_b4b5646572d38f8dc2ea__8aboAf2"
+                        ],
+                        "0.7311492656528632": [
+                            "te_b55abd0952f5f0821e2f__oouBXyT"
+                        ],
+                        "0.6776012818683348": [
+                            "te_b574d5ad4905c1874408__bhxtpEV"
+                        ],
+                        "0.9194422059598986": [
+                            "te_bbb2a3c802411026c575__DPH56nf"
+                        ],
+                        "0.7058846927472775": [
+                            "te_c0099bc899e8c4c8ab9a__GeMRYEL"
+                        ],
+                        "1.1740024200139594": [
+                            "te_c3e467dd1606a69a8f1a__mqAXh5D"
+                        ],
+                        "0.6882741287993164": [
+                            "te_c4e9e8111f9c08b8dc17__zyxghnp"
+                        ],
+                        "0.7323918127151813": [
+                            "te_c7a873428efe858fae1b__4Gn5rwQ"
+                        ],
+                        "0.6805064118488579": [
+                            "te_c8131120832c7422e564__hc6hbRP"
+                        ],
+                        "0.9661278372500157": [
+                            "te_c83a10f3b0dc7ea21318__mp4kGfW"
+                        ],
+                        "1.1980322403543002": [
+                            "te_c9900c614f8f1aad1355__cy2jr3e"
+                        ],
+                        "0.7282751981857701": [
+                            "te_cd4c6c60e262caf266c7__Se2ZfWT"
+                        ],
+                        "0.6192112558682894": [
+                            "te_d08fdcb28e0ea98ce3f5__SCGWrj3"
+                        ],
+                        "1.1678294724431788": [
+                            "te_d2ebbebbaa42db1c1e93__cxgmB5e"
+                        ],
+                        "1.2413468048404": [
+                            "te_d4081cb346bdebf501f4__GFKcsSP"
+                        ],
+                        "0.7919662191899434": [
+                            "te_d6c6937f86d99e48d454__ERuP9iv"
+                        ],
+                        "0.8411689123001636": [
+                            "te_dd94998d3f24adf92569__GQLKzmh"
+                        ],
+                        "0.6581574537509814": [
+                            "te_e3af2d58dd1118e8d353__yEyJmK7"
+                        ],
+                        "0.7221334044078188": [
+                            "te_e4ec2380165195c4b6e3__6tkekyp"
+                        ],
+                        "0.8272236379674788": [
+                            "te_e526dbc34129b79d568d__VxcaHAX"
+                        ],
+                        "0.9076174916405082": [
+                            "te_e6c0803a8ee43575cf46__XWNfjGj"
+                        ],
+                        "1.2006164296477053": [
+                            "te_e6ec2149d19d9fd76295__ochbbiK"
+                        ],
+                        "1.1517672443990938": [
+                            "te_eae9212923596eea3978__Dm9cPoy"
+                        ],
+                        "1.2285602396466708": [
+                            "te_ecc6254f64e2456bd933__ZKiD2Dc"
+                        ],
+                        "0.8307937747721158": [
+                            "te_f005214cd9ec7e9454bc__2Ruoj5Z"
+                        ],
+                        "0.810705031731368": [
+                            "te_f481456ac16ad9d5950c__oCChYvD"
+                        ],
+                        "0.7418879137424419": [
+                            "te_fc5548714797aa134a2c__Q8u72gd"
+                        ],
+                        "0.7758214971397549": [
+                            "te_ff26c6cc3434adeb1198__zJUBPcV"
+                        ]
+                    },
+                    "no_effect_error": {
+                        "0.5908315610542448": [
+                            "te_00308176a841402eeb08__4StuWFx"
+                        ],
+                        "0.1124516212820375": [
+                            "te_01c3a21948a2f2a66be3__6ioqyBv"
+                        ],
+                        "0.5946721383214267": [
+                            "te_020e9732a9f62d8026a2__nLd4EZR"
+                        ],
+                        "1.0892482107905017": [
+                            "te_0481666d67482065937d__VP7QoXY"
+                        ],
+                        "0.6062566492800888": [
+                            "te_08c71285db29240f9a59__PYwfZ4g"
+                        ],
+                        "2.1971316259718408": [
+                            "te_0c65a5ab3fc948cd7afa__uompHa5"
+                        ],
+                        "0.00570389385061385": [
+                            "te_0fada61e202ead0c0125__4No4rWu"
+                        ],
+                        "2.1420726467307185": [
+                            "te_1010cfa12eba4e4403f5__teRWFE5"
+                        ],
+                        "0.7917592636597789": [
+                            "te_145528806e521ddc88bd__jrfjzDH"
+                        ],
+                        "0.9907021298104716": [
+                            "te_18f7155e6c78a1e4eac8__vHPuqYX"
+                        ],
+                        "1.5505962923634824": [
+                            "te_1c74101b432ef6484a7a__QAQqhn9"
+                        ],
+                        "0.007602662483408729": [
+                            "te_215bcf365df9095a841d__zzwupUd"
+                        ],
+                        "0.20717905653819257": [
+                            "te_25f2f2df66c30084a40b__YyLmoCM"
+                        ],
+                        "0.15083175920631006": [
+                            "te_273ae293298387064b11__CVCsYWz"
+                        ],
+                        "1.9607619672661436": [
+                            "te_294cb2cb04e44066a4c0__sfNJzi3"
+                        ],
+                        "2.163509233089222": [
+                            "te_2cc850da6df5f5aadf66__RpJUBeR"
+                        ],
+                        "1.2128723416666078": [
+                            "te_2f5075d1d0198b6440b5__Js2TbX2"
+                        ],
+                        "3.787381864015185": [
+                            "te_2f92d73cd7920f68ceb1__C7fH3ug"
+                        ],
+                        "0.5493600564561057": [
+                            "te_31dafe461f6766587ec7__ww6EfJq"
+                        ],
+                        "1.0132366652924396": [
+                            "te_36dad22fb1e251c368d1__ovSvyPR"
+                        ],
+                        "1.0797168509815747": [
+                            "te_3ef3756d41c83e99e6bd__C62D756"
+                        ],
+                        "1.930952245867011": [
+                            "te_3f1bf6d8674c4d02e812__oT9H8na"
+                        ],
+                        "0.5645519638597709": [
+                            "te_415b53e15f73369801af__Xt5bdqz"
+                        ],
+                        "1.4911951864540067": [
+                            "te_47e97ae4e6f7f0346b77__pPwjBAV"
+                        ],
+                        "0.4775122743833072": [
+                            "te_49acd69d94bf309d890f__DUr6437"
+                        ],
+                        "0.06593882601144671": [
+                            "te_4c9bd2fadaf70c2d12f5__wPStryR"
+                        ],
+                        "0.923560055375816": [
+                            "te_4d2a68ab0b14535be824__yDtFYGu"
+                        ],
+                        "0.519645159289677": [
+                            "te_4f4fae139d0c37bb46c4__osi7iPX"
+                        ],
+                        "1.170747433641743": [
+                            "te_55f247b225f35b83cc96__38K2NJK"
+                        ],
+                        "1.020446253328718": [
+                            "te_57564d19f0be8733d628__qhKqgHz"
+                        ],
+                        "0.46613148258267606": [
+                            "te_5908cf1c2fae81bae293__tSrBTdW"
+                        ],
+                        "1.3164671402977512": [
+                            "te_5d1bef673bdbfaeb365f__xwkq3n6"
+                        ],
+                        "2.565285103327519": [
+                            "te_66e5bacb75f50d6312c4__UjMhSsG"
+                        ],
+                        "0.7441673741097501": [
+                            "te_68fc20f90c0f4651d4bd__4NMpVHu"
+                        ],
+                        "0.18082503357688265": [
+                            "te_6bff60742d0834b7f96b__A6yzBfw"
+                        ],
+                        "1.5125727179069588": [
+                            "te_71f2d6fb169d71fe2b6b__KNmZh35"
+                        ],
+                        "4.351105351646652": [
+                            "te_725a8db85d4d1769c14a__i6c6uu4"
+                        ],
+                        "1.4287970704070603": [
+                            "te_766710d94bc69ebd6833__r3n7xGF"
+                        ],
+                        "1.2879987657939338": [
+                            "te_7723966d5168dc54437b__ugyvFD7"
+                        ],
+                        "0.35411782963149874": [
+                            "te_786d3b0321e061edfeed__w7Shtyj"
+                        ],
+                        "2.8583864558175653": [
+                            "te_7c66347a0ec63dd4968a__4k2HZCR"
+                        ],
+                        "0.5035095898159729": [
+                            "te_7fb2a68d9ed335c9c30e__pxBPpda"
+                        ],
+                        "1.443140016785155": [
+                            "te_8293cb1adb10d30f425e__m4zJCrz"
+                        ],
+                        "0.26274713530766214": [
+                            "te_8a03de59d8d1758aca3c__RaBAfeE"
+                        ],
+                        "4.30707100284385": [
+                            "te_8ee451202f70518688ee__8G82Vpi"
+                        ],
+                        "0.9725372523127912": [
+                            "te_91bbc4cce9412ba2d2eb__aAh4cud"
+                        ],
+                        "1.1472268714601963": [
+                            "te_931d910756a40e49b0f5__vqPM33m"
+                        ],
+                        "1.3203489763105414": [
+                            "te_93e2188f4d1d472399fe__YAUVVzS"
+                        ],
+                        "0.31313251003535436": [
+                            "te_95ecc873424047085c34__pBEwoap"
+                        ],
+                        "2.2099255077938467": [
+                            "te_96214f179530112fcf82__EdHFfC3"
+                        ],
+                        "2.078043364076158": [
+                            "te_9a54769068f4b4a6b908__Queu95F"
+                        ],
+                        "1.5814849064903553": [
+                            "te_9bcfc91d2ca342f2c488__QKqKA6n"
+                        ],
+                        "2.238883316237117": [
+                            "te_9f74303689e1ae94cc5b__Jb4bRah"
+                        ],
+                        "2.138415825125451": [
+                            "te_a107fa720a1d0f9b882c__iDYtahU"
+                        ],
+                        "0.1640518321890424": [
+                            "te_af16dabec7d8d44dc34a__YQqR3BY"
+                        ],
+                        "0.8989353635564665": [
+                            "te_b0c9cfa199225eb0d6d4__J7AEK5H"
+                        ],
+                        "0.578652796477411": [
+                            "te_b4b5646572d38f8dc2ea__8aboAf2"
+                        ],
+                        "0.3483026122063644": [
+                            "te_b55abd0952f5f0821e2f__oouBXyT"
+                        ],
+                        "1.0152838167998022": [
+                            "te_b574d5ad4905c1874408__bhxtpEV"
+                        ],
+                        "2.243496698145942": [
+                            "te_bbb2a3c802411026c575__DPH56nf"
+                        ],
+                        "1.3896254204707543": [
+                            "te_c0099bc899e8c4c8ab9a__GeMRYEL"
+                        ],
+                        "0.13589071868699173": [
+                            "te_c3e467dd1606a69a8f1a__mqAXh5D"
+                        ],
+                        "0.4751017930625322": [
+                            "te_c4e9e8111f9c08b8dc17__zyxghnp"
+                        ],
+                        "2.564140598398551": [
+                            "te_c7a873428efe858fae1b__4Gn5rwQ"
+                        ],
+                        "1.099561603355683": [
+                            "te_c8131120832c7422e564__hc6hbRP"
+                        ],
+                        "0.8521334037922649": [
+                            "te_c83a10f3b0dc7ea21318__mp4kGfW"
+                        ],
+                        "2.177664782975886": [
+                            "te_c9900c614f8f1aad1355__cy2jr3e"
+                        ],
+                        "0.4322503098133217": [
+                            "te_cd4c6c60e262caf266c7__Se2ZfWT"
+                        ],
+                        "0.1417192325114884": [
+                            "te_d08fdcb28e0ea98ce3f5__SCGWrj3"
+                        ],
+                        "0.5545982619372819": [
+                            "te_d2ebbebbaa42db1c1e93__cxgmB5e"
+                        ],
+                        "1.9400954308755924": [
+                            "te_d4081cb346bdebf501f4__GFKcsSP"
+                        ],
+                        "0.18154602829487074": [
+                            "te_d6c6937f86d99e48d454__ERuP9iv"
+                        ],
+                        "2.1616912084519715": [
+                            "te_dd94998d3f24adf92569__GQLKzmh"
+                        ],
+                        "1.0045151495283902": [
+                            "te_e3af2d58dd1118e8d353__yEyJmK7"
+                        ],
+                        "0.3596647410752502": [
+                            "te_e4ec2380165195c4b6e3__6tkekyp"
+                        ],
+                        "0.4546567537625063": [
+                            "te_e526dbc34129b79d568d__VxcaHAX"
+                        ],
+                        "0.3523744022275673": [
+                            "te_e6c0803a8ee43575cf46__XWNfjGj"
+                        ],
+                        "1.6987283059769003": [
+                            "te_e6ec2149d19d9fd76295__ochbbiK"
+                        ],
+                        "1.1899896078643928": [
+                            "te_eae9212923596eea3978__Dm9cPoy"
+                        ],
+                        "0.2874447401776841": [
+                            "te_ecc6254f64e2456bd933__ZKiD2Dc"
+                        ],
+                        "0.7408119114736333": [
+                            "te_f005214cd9ec7e9454bc__2Ruoj5Z"
+                        ],
+                        "1.9068406175305948": [
+                            "te_f481456ac16ad9d5950c__oCChYvD"
+                        ],
+                        "0.9857440190675407": [
+                            "te_fc5548714797aa134a2c__Q8u72gd"
+                        ],
+                        "0.32197463437108553": [
+                            "te_ff26c6cc3434adeb1198__zJUBPcV"
+                        ]
+                    },
+                    "regret_musd": {
+                        "0.0": [
+                            "te_00308176a841402eeb08__4StuWFx",
+                            "te_01c3a21948a2f2a66be3__6ioqyBv",
+                            "te_020e9732a9f62d8026a2__nLd4EZR",
+                            "te_0481666d67482065937d__VP7QoXY",
+                            "te_08c71285db29240f9a59__PYwfZ4g",
+                            "te_0c65a5ab3fc948cd7afa__uompHa5",
+                            "te_0fada61e202ead0c0125__4No4rWu",
+                            "te_1010cfa12eba4e4403f5__teRWFE5",
+                            "te_145528806e521ddc88bd__jrfjzDH",
+                            "te_18f7155e6c78a1e4eac8__vHPuqYX",
+                            "te_1c74101b432ef6484a7a__QAQqhn9",
+                            "te_215bcf365df9095a841d__zzwupUd",
+                            "te_25f2f2df66c30084a40b__YyLmoCM",
+                            "te_273ae293298387064b11__CVCsYWz",
+                            "te_294cb2cb04e44066a4c0__sfNJzi3",
+                            "te_2cc850da6df5f5aadf66__RpJUBeR",
+                            "te_2f5075d1d0198b6440b5__Js2TbX2",
+                            "te_2f92d73cd7920f68ceb1__C7fH3ug",
+                            "te_31dafe461f6766587ec7__ww6EfJq",
+                            "te_36dad22fb1e251c368d1__ovSvyPR",
+                            "te_3ef3756d41c83e99e6bd__C62D756",
+                            "te_415b53e15f73369801af__Xt5bdqz",
+                            "te_47e97ae4e6f7f0346b77__pPwjBAV",
+                            "te_49acd69d94bf309d890f__DUr6437",
+                            "te_4c9bd2fadaf70c2d12f5__wPStryR",
+                            "te_4d2a68ab0b14535be824__yDtFYGu",
+                            "te_4f4fae139d0c37bb46c4__osi7iPX",
+                            "te_55f247b225f35b83cc96__38K2NJK",
+                            "te_57564d19f0be8733d628__qhKqgHz",
+                            "te_5908cf1c2fae81bae293__tSrBTdW",
+                            "te_5d1bef673bdbfaeb365f__xwkq3n6",
+                            "te_66e5bacb75f50d6312c4__UjMhSsG",
+                            "te_68fc20f90c0f4651d4bd__4NMpVHu",
+                            "te_6bff60742d0834b7f96b__A6yzBfw",
+                            "te_71f2d6fb169d71fe2b6b__KNmZh35",
+                            "te_725a8db85d4d1769c14a__i6c6uu4",
+                            "te_766710d94bc69ebd6833__r3n7xGF",
+                            "te_7723966d5168dc54437b__ugyvFD7",
+                            "te_786d3b0321e061edfeed__w7Shtyj",
+                            "te_7c66347a0ec63dd4968a__4k2HZCR",
+                            "te_7fb2a68d9ed335c9c30e__pxBPpda",
+                            "te_8293cb1adb10d30f425e__m4zJCrz",
+                            "te_8a03de59d8d1758aca3c__RaBAfeE",
+                            "te_8ee451202f70518688ee__8G82Vpi",
+                            "te_91bbc4cce9412ba2d2eb__aAh4cud",
+                            "te_931d910756a40e49b0f5__vqPM33m",
+                            "te_93e2188f4d1d472399fe__YAUVVzS",
+                            "te_95ecc873424047085c34__pBEwoap",
+                            "te_96214f179530112fcf82__EdHFfC3",
+                            "te_9a54769068f4b4a6b908__Queu95F",
+                            "te_9bcfc91d2ca342f2c488__QKqKA6n",
+                            "te_9f74303689e1ae94cc5b__Jb4bRah",
+                            "te_a107fa720a1d0f9b882c__iDYtahU",
+                            "te_af16dabec7d8d44dc34a__YQqR3BY",
+                            "te_b0c9cfa199225eb0d6d4__J7AEK5H",
+                            "te_b4b5646572d38f8dc2ea__8aboAf2",
+                            "te_b55abd0952f5f0821e2f__oouBXyT",
+                            "te_b574d5ad4905c1874408__bhxtpEV",
+                            "te_bbb2a3c802411026c575__DPH56nf",
+                            "te_c0099bc899e8c4c8ab9a__GeMRYEL",
+                            "te_c3e467dd1606a69a8f1a__mqAXh5D",
+                            "te_c4e9e8111f9c08b8dc17__zyxghnp",
+                            "te_c7a873428efe858fae1b__4Gn5rwQ",
+                            "te_c8131120832c7422e564__hc6hbRP",
+                            "te_c83a10f3b0dc7ea21318__mp4kGfW",
+                            "te_c9900c614f8f1aad1355__cy2jr3e",
+                            "te_cd4c6c60e262caf266c7__Se2ZfWT",
+                            "te_d08fdcb28e0ea98ce3f5__SCGWrj3",
+                            "te_d2ebbebbaa42db1c1e93__cxgmB5e",
+                            "te_d4081cb346bdebf501f4__GFKcsSP",
+                            "te_d6c6937f86d99e48d454__ERuP9iv",
+                            "te_dd94998d3f24adf92569__GQLKzmh",
+                            "te_e3af2d58dd1118e8d353__yEyJmK7",
+                            "te_e4ec2380165195c4b6e3__6tkekyp",
+                            "te_e526dbc34129b79d568d__VxcaHAX",
+                            "te_e6c0803a8ee43575cf46__XWNfjGj",
+                            "te_e6ec2149d19d9fd76295__ochbbiK",
+                            "te_eae9212923596eea3978__Dm9cPoy",
+                            "te_ecc6254f64e2456bd933__ZKiD2Dc",
+                            "te_f005214cd9ec7e9454bc__2Ruoj5Z",
+                            "te_f481456ac16ad9d5950c__oCChYvD",
+                            "te_fc5548714797aa134a2c__Q8u72gd",
+                            "te_ff26c6cc3434adeb1198__zJUBPcV"
+                        ],
+                        "2.397929757954292": [
+                            "te_3f1bf6d8674c4d02e812__oT9H8na"
+                        ]
+                    },
+                    "reproduced": {
+                        "1": [
+                            "te_00308176a841402eeb08__4StuWFx",
+                            "te_01c3a21948a2f2a66be3__6ioqyBv",
+                            "te_020e9732a9f62d8026a2__nLd4EZR",
+                            "te_0481666d67482065937d__VP7QoXY",
+                            "te_08c71285db29240f9a59__PYwfZ4g",
+                            "te_0c65a5ab3fc948cd7afa__uompHa5",
+                            "te_0fada61e202ead0c0125__4No4rWu",
+                            "te_1010cfa12eba4e4403f5__teRWFE5",
+                            "te_145528806e521ddc88bd__jrfjzDH",
+                            "te_18f7155e6c78a1e4eac8__vHPuqYX",
+                            "te_1c74101b432ef6484a7a__QAQqhn9",
+                            "te_215bcf365df9095a841d__zzwupUd",
+                            "te_25f2f2df66c30084a40b__YyLmoCM",
+                            "te_273ae293298387064b11__CVCsYWz",
+                            "te_294cb2cb04e44066a4c0__sfNJzi3",
+                            "te_2cc850da6df5f5aadf66__RpJUBeR",
+                            "te_2f5075d1d0198b6440b5__Js2TbX2",
+                            "te_2f92d73cd7920f68ceb1__C7fH3ug",
+                            "te_31dafe461f6766587ec7__ww6EfJq",
+                            "te_36dad22fb1e251c368d1__ovSvyPR",
+                            "te_3ef3756d41c83e99e6bd__C62D756",
+                            "te_3f1bf6d8674c4d02e812__oT9H8na",
+                            "te_415b53e15f73369801af__Xt5bdqz",
+                            "te_47e97ae4e6f7f0346b77__pPwjBAV",
+                            "te_49acd69d94bf309d890f__DUr6437",
+                            "te_4c9bd2fadaf70c2d12f5__wPStryR",
+                            "te_4d2a68ab0b14535be824__yDtFYGu",
+                            "te_4f4fae139d0c37bb46c4__osi7iPX",
+                            "te_55f247b225f35b83cc96__38K2NJK",
+                            "te_57564d19f0be8733d628__qhKqgHz",
+                            "te_5908cf1c2fae81bae293__tSrBTdW",
+                            "te_5d1bef673bdbfaeb365f__xwkq3n6",
+                            "te_66e5bacb75f50d6312c4__UjMhSsG",
+                            "te_68fc20f90c0f4651d4bd__4NMpVHu",
+                            "te_6bff60742d0834b7f96b__A6yzBfw",
+                            "te_71f2d6fb169d71fe2b6b__KNmZh35",
+                            "te_725a8db85d4d1769c14a__i6c6uu4",
+                            "te_766710d94bc69ebd6833__r3n7xGF",
+                            "te_7723966d5168dc54437b__ugyvFD7",
+                            "te_786d3b0321e061edfeed__w7Shtyj",
+                            "te_7c66347a0ec63dd4968a__4k2HZCR",
+                            "te_7fb2a68d9ed335c9c30e__pxBPpda",
+                            "te_8293cb1adb10d30f425e__m4zJCrz",
+                            "te_8a03de59d8d1758aca3c__RaBAfeE",
+                            "te_8ee451202f70518688ee__8G82Vpi",
+                            "te_91bbc4cce9412ba2d2eb__aAh4cud",
+                            "te_931d910756a40e49b0f5__vqPM33m",
+                            "te_93e2188f4d1d472399fe__YAUVVzS",
+                            "te_95ecc873424047085c34__pBEwoap",
+                            "te_96214f179530112fcf82__EdHFfC3",
+                            "te_9a54769068f4b4a6b908__Queu95F",
+                            "te_9bcfc91d2ca342f2c488__QKqKA6n",
+                            "te_9f74303689e1ae94cc5b__Jb4bRah",
+                            "te_a107fa720a1d0f9b882c__iDYtahU",
+                            "te_af16dabec7d8d44dc34a__YQqR3BY",
+                            "te_b0c9cfa199225eb0d6d4__J7AEK5H",
+                            "te_b4b5646572d38f8dc2ea__8aboAf2",
+                            "te_b55abd0952f5f0821e2f__oouBXyT",
+                            "te_b574d5ad4905c1874408__bhxtpEV",
+                            "te_bbb2a3c802411026c575__DPH56nf",
+                            "te_c0099bc899e8c4c8ab9a__GeMRYEL",
+                            "te_c3e467dd1606a69a8f1a__mqAXh5D",
+                            "te_c4e9e8111f9c08b8dc17__zyxghnp",
+                            "te_c7a873428efe858fae1b__4Gn5rwQ",
+                            "te_c8131120832c7422e564__hc6hbRP",
+                            "te_c83a10f3b0dc7ea21318__mp4kGfW",
+                            "te_c9900c614f8f1aad1355__cy2jr3e",
+                            "te_cd4c6c60e262caf266c7__Se2ZfWT",
+                            "te_d08fdcb28e0ea98ce3f5__SCGWrj3",
+                            "te_d2ebbebbaa42db1c1e93__cxgmB5e",
+                            "te_d4081cb346bdebf501f4__GFKcsSP",
+                            "te_d6c6937f86d99e48d454__ERuP9iv",
+                            "te_dd94998d3f24adf92569__GQLKzmh",
+                            "te_e3af2d58dd1118e8d353__yEyJmK7",
+                            "te_e4ec2380165195c4b6e3__6tkekyp",
+                            "te_e526dbc34129b79d568d__VxcaHAX",
+                            "te_e6c0803a8ee43575cf46__XWNfjGj",
+                            "te_e6ec2149d19d9fd76295__ochbbiK",
+                            "te_eae9212923596eea3978__Dm9cPoy",
+                            "te_ecc6254f64e2456bd933__ZKiD2Dc",
+                            "te_f005214cd9ec7e9454bc__2Ruoj5Z",
+                            "te_f481456ac16ad9d5950c__oCChYvD",
+                            "te_fc5548714797aa134a2c__Q8u72gd",
+                            "te_ff26c6cc3434adeb1198__zJUBPcV"
+                        ]
+                    },
+                    "reward": {
+                        "1.0": [
+                            "te_00308176a841402eeb08__4StuWFx",
+                            "te_01c3a21948a2f2a66be3__6ioqyBv",
+                            "te_020e9732a9f62d8026a2__nLd4EZR",
+                            "te_0481666d67482065937d__VP7QoXY",
+                            "te_08c71285db29240f9a59__PYwfZ4g",
+                            "te_0c65a5ab3fc948cd7afa__uompHa5",
+                            "te_0fada61e202ead0c0125__4No4rWu",
+                            "te_1010cfa12eba4e4403f5__teRWFE5",
+                            "te_145528806e521ddc88bd__jrfjzDH",
+                            "te_18f7155e6c78a1e4eac8__vHPuqYX",
+                            "te_1c74101b432ef6484a7a__QAQqhn9",
+                            "te_215bcf365df9095a841d__zzwupUd",
+                            "te_25f2f2df66c30084a40b__YyLmoCM",
+                            "te_273ae293298387064b11__CVCsYWz",
+                            "te_294cb2cb04e44066a4c0__sfNJzi3",
+                            "te_2cc850da6df5f5aadf66__RpJUBeR",
+                            "te_2f5075d1d0198b6440b5__Js2TbX2",
+                            "te_2f92d73cd7920f68ceb1__C7fH3ug",
+                            "te_31dafe461f6766587ec7__ww6EfJq",
+                            "te_36dad22fb1e251c368d1__ovSvyPR",
+                            "te_3ef3756d41c83e99e6bd__C62D756",
+                            "te_3f1bf6d8674c4d02e812__oT9H8na",
+                            "te_415b53e15f73369801af__Xt5bdqz",
+                            "te_47e97ae4e6f7f0346b77__pPwjBAV",
+                            "te_49acd69d94bf309d890f__DUr6437",
+                            "te_4c9bd2fadaf70c2d12f5__wPStryR",
+                            "te_4d2a68ab0b14535be824__yDtFYGu",
+                            "te_4f4fae139d0c37bb46c4__osi7iPX",
+                            "te_55f247b225f35b83cc96__38K2NJK",
+                            "te_57564d19f0be8733d628__qhKqgHz",
+                            "te_5908cf1c2fae81bae293__tSrBTdW",
+                            "te_5d1bef673bdbfaeb365f__xwkq3n6",
+                            "te_66e5bacb75f50d6312c4__UjMhSsG",
+                            "te_68fc20f90c0f4651d4bd__4NMpVHu",
+                            "te_6bff60742d0834b7f96b__A6yzBfw",
+                            "te_71f2d6fb169d71fe2b6b__KNmZh35",
+                            "te_725a8db85d4d1769c14a__i6c6uu4",
+                            "te_766710d94bc69ebd6833__r3n7xGF",
+                            "te_7723966d5168dc54437b__ugyvFD7",
+                            "te_786d3b0321e061edfeed__w7Shtyj",
+                            "te_7c66347a0ec63dd4968a__4k2HZCR",
+                            "te_7fb2a68d9ed335c9c30e__pxBPpda",
+                            "te_8293cb1adb10d30f425e__m4zJCrz",
+                            "te_8a03de59d8d1758aca3c__RaBAfeE",
+                            "te_8ee451202f70518688ee__8G82Vpi",
+                            "te_91bbc4cce9412ba2d2eb__aAh4cud",
+                            "te_931d910756a40e49b0f5__vqPM33m",
+                            "te_93e2188f4d1d472399fe__YAUVVzS",
+                            "te_95ecc873424047085c34__pBEwoap",
+                            "te_96214f179530112fcf82__EdHFfC3",
+                            "te_9a54769068f4b4a6b908__Queu95F",
+                            "te_9bcfc91d2ca342f2c488__QKqKA6n",
+                            "te_9f74303689e1ae94cc5b__Jb4bRah",
+                            "te_a107fa720a1d0f9b882c__iDYtahU",
+                            "te_af16dabec7d8d44dc34a__YQqR3BY",
+                            "te_b0c9cfa199225eb0d6d4__J7AEK5H",
+                            "te_b4b5646572d38f8dc2ea__8aboAf2",
+                            "te_b55abd0952f5f0821e2f__oouBXyT",
+                            "te_b574d5ad4905c1874408__bhxtpEV",
+                            "te_bbb2a3c802411026c575__DPH56nf",
+                            "te_c0099bc899e8c4c8ab9a__GeMRYEL",
+                            "te_c3e467dd1606a69a8f1a__mqAXh5D",
+                            "te_c4e9e8111f9c08b8dc17__zyxghnp",
+                            "te_c7a873428efe858fae1b__4Gn5rwQ",
+                            "te_c8131120832c7422e564__hc6hbRP",
+                            "te_c83a10f3b0dc7ea21318__mp4kGfW",
+                            "te_c9900c614f8f1aad1355__cy2jr3e",
+                            "te_cd4c6c60e262caf266c7__Se2ZfWT",
+                            "te_d08fdcb28e0ea98ce3f5__SCGWrj3",
+                            "te_d2ebbebbaa42db1c1e93__cxgmB5e",
+                            "te_d4081cb346bdebf501f4__GFKcsSP",
+                            "te_d6c6937f86d99e48d454__ERuP9iv",
+                            "te_dd94998d3f24adf92569__GQLKzmh",
+                            "te_e3af2d58dd1118e8d353__yEyJmK7",
+                            "te_e4ec2380165195c4b6e3__6tkekyp",
+                            "te_e526dbc34129b79d568d__VxcaHAX",
+                            "te_e6c0803a8ee43575cf46__XWNfjGj",
+                            "te_e6ec2149d19d9fd76295__ochbbiK",
+                            "te_eae9212923596eea3978__Dm9cPoy",
+                            "te_ecc6254f64e2456bd933__ZKiD2Dc",
+                            "te_f005214cd9ec7e9454bc__2Ruoj5Z",
+                            "te_f481456ac16ad9d5950c__oCChYvD",
+                            "te_fc5548714797aa134a2c__Q8u72gd",
+                            "te_ff26c6cc3434adeb1198__zJUBPcV"
+                        ]
+                    },
+                    "serious_miss": {
+                        "0": [
+                            "te_00308176a841402eeb08__4StuWFx",
+                            "te_01c3a21948a2f2a66be3__6ioqyBv",
+                            "te_020e9732a9f62d8026a2__nLd4EZR",
+                            "te_0481666d67482065937d__VP7QoXY",
+                            "te_08c71285db29240f9a59__PYwfZ4g",
+                            "te_0c65a5ab3fc948cd7afa__uompHa5",
+                            "te_0fada61e202ead0c0125__4No4rWu",
+                            "te_1010cfa12eba4e4403f5__teRWFE5",
+                            "te_145528806e521ddc88bd__jrfjzDH",
+                            "te_18f7155e6c78a1e4eac8__vHPuqYX",
+                            "te_1c74101b432ef6484a7a__QAQqhn9",
+                            "te_215bcf365df9095a841d__zzwupUd",
+                            "te_25f2f2df66c30084a40b__YyLmoCM",
+                            "te_273ae293298387064b11__CVCsYWz",
+                            "te_294cb2cb04e44066a4c0__sfNJzi3",
+                            "te_2cc850da6df5f5aadf66__RpJUBeR",
+                            "te_2f5075d1d0198b6440b5__Js2TbX2",
+                            "te_2f92d73cd7920f68ceb1__C7fH3ug",
+                            "te_31dafe461f6766587ec7__ww6EfJq",
+                            "te_36dad22fb1e251c368d1__ovSvyPR",
+                            "te_3ef3756d41c83e99e6bd__C62D756",
+                            "te_3f1bf6d8674c4d02e812__oT9H8na",
+                            "te_415b53e15f73369801af__Xt5bdqz",
+                            "te_47e97ae4e6f7f0346b77__pPwjBAV",
+                            "te_49acd69d94bf309d890f__DUr6437",
+                            "te_4c9bd2fadaf70c2d12f5__wPStryR",
+                            "te_4d2a68ab0b14535be824__yDtFYGu",
+                            "te_4f4fae139d0c37bb46c4__osi7iPX",
+                            "te_55f247b225f35b83cc96__38K2NJK",
+                            "te_57564d19f0be8733d628__qhKqgHz",
+                            "te_5908cf1c2fae81bae293__tSrBTdW",
+                            "te_5d1bef673bdbfaeb365f__xwkq3n6",
+                            "te_66e5bacb75f50d6312c4__UjMhSsG",
+                            "te_68fc20f90c0f4651d4bd__4NMpVHu",
+                            "te_6bff60742d0834b7f96b__A6yzBfw",
+                            "te_71f2d6fb169d71fe2b6b__KNmZh35",
+                            "te_725a8db85d4d1769c14a__i6c6uu4",
+                            "te_766710d94bc69ebd6833__r3n7xGF",
+                            "te_7723966d5168dc54437b__ugyvFD7",
+                            "te_786d3b0321e061edfeed__w7Shtyj",
+                            "te_7c66347a0ec63dd4968a__4k2HZCR",
+                            "te_7fb2a68d9ed335c9c30e__pxBPpda",
+                            "te_8293cb1adb10d30f425e__m4zJCrz",
+                            "te_8a03de59d8d1758aca3c__RaBAfeE",
+                            "te_8ee451202f70518688ee__8G82Vpi",
+                            "te_91bbc4cce9412ba2d2eb__aAh4cud",
+                            "te_931d910756a40e49b0f5__vqPM33m",
+                            "te_93e2188f4d1d472399fe__YAUVVzS",
+                            "te_95ecc873424047085c34__pBEwoap",
+                            "te_96214f179530112fcf82__EdHFfC3",
+                            "te_9a54769068f4b4a6b908__Queu95F",
+                            "te_9bcfc91d2ca342f2c488__QKqKA6n",
+                            "te_9f74303689e1ae94cc5b__Jb4bRah",
+                            "te_a107fa720a1d0f9b882c__iDYtahU",
+                            "te_af16dabec7d8d44dc34a__YQqR3BY",
+                            "te_b0c9cfa199225eb0d6d4__J7AEK5H",
+                            "te_b4b5646572d38f8dc2ea__8aboAf2",
+                            "te_b55abd0952f5f0821e2f__oouBXyT",
+                            "te_b574d5ad4905c1874408__bhxtpEV",
+                            "te_bbb2a3c802411026c575__DPH56nf",
+                            "te_c0099bc899e8c4c8ab9a__GeMRYEL",
+                            "te_c3e467dd1606a69a8f1a__mqAXh5D",
+                            "te_c4e9e8111f9c08b8dc17__zyxghnp",
+                            "te_c7a873428efe858fae1b__4Gn5rwQ",
+                            "te_c8131120832c7422e564__hc6hbRP",
+                            "te_c83a10f3b0dc7ea21318__mp4kGfW",
+                            "te_c9900c614f8f1aad1355__cy2jr3e",
+                            "te_cd4c6c60e262caf266c7__Se2ZfWT",
+                            "te_d08fdcb28e0ea98ce3f5__SCGWrj3",
+                            "te_d2ebbebbaa42db1c1e93__cxgmB5e",
+                            "te_d4081cb346bdebf501f4__GFKcsSP",
+                            "te_d6c6937f86d99e48d454__ERuP9iv",
+                            "te_dd94998d3f24adf92569__GQLKzmh",
+                            "te_e3af2d58dd1118e8d353__yEyJmK7",
+                            "te_e4ec2380165195c4b6e3__6tkekyp",
+                            "te_e526dbc34129b79d568d__VxcaHAX",
+                            "te_e6c0803a8ee43575cf46__XWNfjGj",
+                            "te_e6ec2149d19d9fd76295__ochbbiK",
+                            "te_eae9212923596eea3978__Dm9cPoy",
+                            "te_ecc6254f64e2456bd933__ZKiD2Dc",
+                            "te_f005214cd9ec7e9454bc__2Ruoj5Z",
+                            "te_f481456ac16ad9d5950c__oCChYvD",
+                            "te_fc5548714797aa134a2c__Q8u72gd",
+                            "te_ff26c6cc3434adeb1198__zJUBPcV"
+                        ]
+                    },
+                    "submitted": {
+                        "1": [
+                            "te_00308176a841402eeb08__4StuWFx",
+                            "te_01c3a21948a2f2a66be3__6ioqyBv",
+                            "te_020e9732a9f62d8026a2__nLd4EZR",
+                            "te_0481666d67482065937d__VP7QoXY",
+                            "te_08c71285db29240f9a59__PYwfZ4g",
+                            "te_0c65a5ab3fc948cd7afa__uompHa5",
+                            "te_0fada61e202ead0c0125__4No4rWu",
+                            "te_1010cfa12eba4e4403f5__teRWFE5",
+                            "te_145528806e521ddc88bd__jrfjzDH",
+                            "te_18f7155e6c78a1e4eac8__vHPuqYX",
+                            "te_1c74101b432ef6484a7a__QAQqhn9",
+                            "te_215bcf365df9095a841d__zzwupUd",
+                            "te_25f2f2df66c30084a40b__YyLmoCM",
+                            "te_273ae293298387064b11__CVCsYWz",
+                            "te_294cb2cb04e44066a4c0__sfNJzi3",
+                            "te_2cc850da6df5f5aadf66__RpJUBeR",
+                            "te_2f5075d1d0198b6440b5__Js2TbX2",
+                            "te_2f92d73cd7920f68ceb1__C7fH3ug",
+                            "te_31dafe461f6766587ec7__ww6EfJq",
+                            "te_36dad22fb1e251c368d1__ovSvyPR",
+                            "te_3ef3756d41c83e99e6bd__C62D756",
+                            "te_3f1bf6d8674c4d02e812__oT9H8na",
+                            "te_415b53e15f73369801af__Xt5bdqz",
+                            "te_47e97ae4e6f7f0346b77__pPwjBAV",
+                            "te_49acd69d94bf309d890f__DUr6437",
+                            "te_4c9bd2fadaf70c2d12f5__wPStryR",
+                            "te_4d2a68ab0b14535be824__yDtFYGu",
+                            "te_4f4fae139d0c37bb46c4__osi7iPX",
+                            "te_55f247b225f35b83cc96__38K2NJK",
+                            "te_57564d19f0be8733d628__qhKqgHz",
+                            "te_5908cf1c2fae81bae293__tSrBTdW",
+                            "te_5d1bef673bdbfaeb365f__xwkq3n6",
+                            "te_66e5bacb75f50d6312c4__UjMhSsG",
+                            "te_68fc20f90c0f4651d4bd__4NMpVHu",
+                            "te_6bff60742d0834b7f96b__A6yzBfw",
+                            "te_71f2d6fb169d71fe2b6b__KNmZh35",
+                            "te_725a8db85d4d1769c14a__i6c6uu4",
+                            "te_766710d94bc69ebd6833__r3n7xGF",
+                            "te_7723966d5168dc54437b__ugyvFD7",
+                            "te_786d3b0321e061edfeed__w7Shtyj",
+                            "te_7c66347a0ec63dd4968a__4k2HZCR",
+                            "te_7fb2a68d9ed335c9c30e__pxBPpda",
+                            "te_8293cb1adb10d30f425e__m4zJCrz",
+                            "te_8a03de59d8d1758aca3c__RaBAfeE",
+                            "te_8ee451202f70518688ee__8G82Vpi",
+                            "te_91bbc4cce9412ba2d2eb__aAh4cud",
+                            "te_931d910756a40e49b0f5__vqPM33m",
+                            "te_93e2188f4d1d472399fe__YAUVVzS",
+                            "te_95ecc873424047085c34__pBEwoap",
+                            "te_96214f179530112fcf82__EdHFfC3",
+                            "te_9a54769068f4b4a6b908__Queu95F",
+                            "te_9bcfc91d2ca342f2c488__QKqKA6n",
+                            "te_9f74303689e1ae94cc5b__Jb4bRah",
+                            "te_a107fa720a1d0f9b882c__iDYtahU",
+                            "te_af16dabec7d8d44dc34a__YQqR3BY",
+                            "te_b0c9cfa199225eb0d6d4__J7AEK5H",
+                            "te_b4b5646572d38f8dc2ea__8aboAf2",
+                            "te_b55abd0952f5f0821e2f__oouBXyT",
+                            "te_b574d5ad4905c1874408__bhxtpEV",
+                            "te_bbb2a3c802411026c575__DPH56nf",
+                            "te_c0099bc899e8c4c8ab9a__GeMRYEL",
+                            "te_c3e467dd1606a69a8f1a__mqAXh5D",
+                            "te_c4e9e8111f9c08b8dc17__zyxghnp",
+                            "te_c7a873428efe858fae1b__4Gn5rwQ",
+                            "te_c8131120832c7422e564__hc6hbRP",
+                            "te_c83a10f3b0dc7ea21318__mp4kGfW",
+                            "te_c9900c614f8f1aad1355__cy2jr3e",
+                            "te_cd4c6c60e262caf266c7__Se2ZfWT",
+                            "te_d08fdcb28e0ea98ce3f5__SCGWrj3",
+                            "te_d2ebbebbaa42db1c1e93__cxgmB5e",
+                            "te_d4081cb346bdebf501f4__GFKcsSP",
+                            "te_d6c6937f86d99e48d454__ERuP9iv",
+                            "te_dd94998d3f24adf92569__GQLKzmh",
+                            "te_e3af2d58dd1118e8d353__yEyJmK7",
+                            "te_e4ec2380165195c4b6e3__6tkekyp",
+                            "te_e526dbc34129b79d568d__VxcaHAX",
+                            "te_e6c0803a8ee43575cf46__XWNfjGj",
+                            "te_e6ec2149d19d9fd76295__ochbbiK",
+                            "te_eae9212923596eea3978__Dm9cPoy",
+                            "te_ecc6254f64e2456bd933__ZKiD2Dc",
+                            "te_f005214cd9ec7e9454bc__2Ruoj5Z",
+                            "te_f481456ac16ad9d5950c__oCChYvD",
+                            "te_fc5548714797aa134a2c__Q8u72gd",
+                            "te_ff26c6cc3434adeb1198__zJUBPcV"
+                        ]
+                    }
+                },
+                "exception_stats": {}
+            }
+        },
+        "n_input_tokens": null,
+        "n_cache_tokens": null,
+        "n_output_tokens": null,
+        "cost_usd": null
+    }
+}

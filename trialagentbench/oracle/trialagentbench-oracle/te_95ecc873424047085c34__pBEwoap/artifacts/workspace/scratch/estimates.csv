@@ -1,0 +1,3 @@
+target_id,estimate,lower,upper
+marginal_kidney_failure_free_rmst_difference,0.032348861102491355,-47.07348244378332,47.1381801659883
+marginal_kidney_failure_free_rmst_difference_risk,0.0,-1.0,1.0

@@ -1,0 +1,3 @@
+target_id,estimate,lower,upper
+marginal_all_cause_death_risk_difference,-0.2218358657142765,-0.28727426678840945,-0.15639746464014354
+marginal_all_cause_death_risk_difference_rmst,0.0,-1.0,1.0

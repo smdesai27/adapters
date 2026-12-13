@@ -1,0 +1,12 @@
+{
+ "answered_share": 1.0,
+ "e_ref": 1.1740024200139594,
+ "interval_coverage": 0.9,
+ "nae": 1.1740024200139594,
+ "no_effect_error": 0.13589071868699173,
+ "regret_musd": 0.0,
+ "reproduced": 1,
+ "reward": 1.0,
+ "serious_miss": 0,
+ "submitted": 1
+}

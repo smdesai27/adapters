@@ -1,0 +1,51 @@
+{
+ "gate": {
+  "entrypoint": "analysis.py",
+  "error": null,
+  "status": "reproduced"
+ },
+ "handoff_error": null,
+ "primary_answer": [
+  0.5915272630511023,
+  0.3427851106331984,
+  1.020769257703109
+ ],
+ "response_error": null,
+ "rewards": {
+  "answered_share": 1.0,
+  "e_ref": 0.8388966769518809,
+  "interval_coverage": 0.9333333333333333,
+  "nae": 0.8388966769518809,
+  "no_effect_error": 0.578652796477411,
+  "regret_musd": 0.0,
+  "reproduced": 1,
+  "reward": 1.0,
+  "serious_miss": 0,
+  "submitted": 1
+ },
+ "scoring_problem": null,
+ "session_loss": {},
+ "submission_check": {
+  "accepted": true,
+  "checkpoint": "te_b4b5646572d38f8dc2ea",
+  "error": null,
+  "executions": [
+   {
+    "error_output": null,
+    "seconds": 0.02271574700716883,
+    "status": "success"
+   },
+   {
+    "error_output": null,
+    "seconds": 0.02460867800982669,
+    "status": "success"
+   }
+  ],
+  "interactive_session": "reset; scratch/estimates.csv now holds the saved script's output",
+  "missing_targets": [],
+  "reproducible": true,
+  "scope": "saved-script result capture; public evidence only, no accuracy feedback",
+  "status": "reproduced"
+ },
+ "task_id": "te_b4b5646572d38f8dc2ea"
+}
